@@ -4,10 +4,14 @@
   <img src="https://raw.githubusercontent.com/U1s1-king/U1s1-king/main/assets/readme-hero.svg" width="100%" alt="U1S1-KING — personal digital space">
 </a>
 
-### Hi, I'm king 👋
+### king
 
-A little corner of the internet, built to feel like its own world.
-I make personal web spaces, Live2D desktop companions, and interface skins.
+**花许风摇曳，我许你**
+
+这里是自我介绍喵——  
+本喵是懒虫喵，喜欢踢球跟听歌，再一个就是睡大觉喵。
+
+慕尼黑 · 学生 · 摄影 / 阅读 / 踢球
 
 **[ENTER THE SPACE ↗](https://zhaokening.ccwu.cc/)** · **[REPOSITORIES](https://github.com/U1s1-king?tab=repositories)**
 
