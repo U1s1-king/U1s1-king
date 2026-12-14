@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffafc"/>
+      <stop offset="100%" stop-color="#f7e8f0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e84d7d"/>
+      <stop offset="100%" stop-color="#f5b7cc" stop-opacity=".3"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="638" height="188" rx="18" fill="url(#bg)" stroke="#f0d5e1"/>
+  <rect x="1" y="1" width="638" height="4" rx="2" fill="url(#edge)"/>
+  <circle cx="590" cy="48" r="52" fill="#e84d7d" opacity=".07"/>
+  <text x="46" y="42" font-family="'Courier New', monospace" font-size="12" fill="#b08a9b">01 / THE DIGITAL SPACE</text>
+  <text x="46" y="80" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#3d2a35">king.github.io</text>
+  <text x="46" y="110" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7b6370">Journal, archive, music, tools, games and TV —</text>
+  <text x="46" y="130" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7b6370">one connected little world.</text>
+  <rect x="46" y="140" width="59.2" height="24" rx="12" fill="#e84d7d" opacity=".12"/>
+    <text x="75.6" y="156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#e84d7d">HTML</text>
+  <rect x="113.2" y="140" width="50.9" height="24" rx="12" fill="#e84d7d" opacity=".12"/>
+    <text x="138.7" y="156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#e84d7d">CSS</text>
+  <rect x="172.10000000000002" y="140" width="109.0" height="24" rx="12" fill="#e84d7d" opacity=".12"/>
+    <text x="226.6" y="156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#e84d7d">JavaScript</text>
+  <path d="M556 140 h38 m-10 -8 l10 8 l-10 8" fill="none" stroke="#e84d7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
